@@ -1,0 +1,1 @@
+The vibe is a repo where every name is one refactor stale: user_id holds an email, is_valid returns a paragraph of excuses, and the oldest directory is still called temp.
